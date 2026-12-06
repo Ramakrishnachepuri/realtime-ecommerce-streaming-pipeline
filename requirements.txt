@@ -1,0 +1,5 @@
+# Runtime dependencies (producer + streaming job)
+pyspark==3.5.3
+confluent-kafka==2.6.1
+Faker==30.8.2
+psycopg2-binary==2.9.10
